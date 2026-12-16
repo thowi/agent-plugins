@@ -1,6 +1,6 @@
 ---
 name: agent-usage
-description: Report where Claude Code usage goes (slash commands, skills, subagents, kinds of work, repos) in tokens and share of the 5-hour and weekly limits, list levers, and answer follow-up questions with SQL. Use when the user asks what uses their tokens or limits, why they hit a limit, what a command, skill, subagent or chat costs, or invokes /agent-usage.
+description: Show which commands, skills, subagents and chats use up Claude Code tokens and limits.
 ---
 
 # Agent usage
