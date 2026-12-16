@@ -1,0 +1,9 @@
+{
+  "name": "agent-usage",
+  "description": "Shows where your Claude Code usage goes: Commands, skills, subagents, kinds of work and repos.",
+  "author": {
+    "name": "thowi"
+  },
+  "repository": "https://github.com/thowi/agent-plugins",
+  "license": "MIT"
+}

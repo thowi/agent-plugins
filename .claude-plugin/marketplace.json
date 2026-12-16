@@ -1,0 +1,14 @@
+{
+  "name": "thowi",
+  "description": "Plugins for coding agents",
+  "owner": {
+    "name": "thowi"
+  },
+  "plugins": [
+    {
+      "name": "agent-usage",
+      "source": "./plugins/agent-usage",
+      "description": "Shows where your Claude Code usage goes: Commands, skills, subagents, kinds of work and repos."
+    }
+  ]
+}

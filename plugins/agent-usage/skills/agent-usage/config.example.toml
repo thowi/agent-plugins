@@ -1,0 +1,21 @@
+# Copy to config.toml in the data folder (~/.local/share/agent-usage/). Every key is optional.
+
+# Folders whose direct children are repos. Work elsewhere shows as its path below home.
+code_roots = ["~/Code"]
+
+# Repos that count as "agent tooling" in "1 Totals".
+tooling_repos = []
+
+# Dated changes of your setup. The report compares the metric before and after. Metrics: Rows of "0 Trends".
+# [[changes]]
+# date = "2026-01-31"
+# name = "Rule: One chat per task"
+# metric = "Cache reads above 100k"
+
+# Slash command or skill name (without plugin prefix) to kind of work, on top of the rules in labels.py.
+[command_labels]
+# my-command = "review"
+
+# Folder name to the name in the report.
+[repo_names]
+# old-name = "new-name"
